@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lecture: CSS Selectors Explained</title>
+<style>
+    body {
+        font-family: Arial, sans-serif;
+        background-color: #f5f5f5;
+        margin: 20px;
+        line-height: 1.6;
+    }
+    .lecture-container {
+        max-width: 900px;
+        margin: auto;
+        background-color: #fff;
+        padding: 20px;
+        border-radius: 8px;
+        box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    }
+    .section {
+        margin-bottom: 20px;
+        padding: 15px;
+        border: 1px solid #ccc;
+        border-radius: 6px;
+        background-color: #fafafa;
+    }
+    .section-title {
+        font-weight: bold;
+        font-size: 18px;
+        color: #333;
+        margin-bottom: 10px;
+    }
+    h3 {
+        color: #007BFF;
+        margin-top: 0;
+    }
+    pre {
+        background-color: #e8e8e8;
+        padding: 10px;
+        border-radius: 4px;
+        overflow-x: auto;
+    }
+    ul {
+        margin-left: 20px;
+    }
+    li {
+        margin: 5px 0;
+    }
+    .example-box {
+        padding: 10px;
+        margin: 10px 0;
+        border-radius: 4px;
+        background-color: #e0f7fa;
+    }
+    p.example {
+        padding: 5px;
+        border-radius: 3px;
+        margin: 5px 0;
+    }
+</style>
+</head>
+<body>
+
+<h1>Lecture: CSS Selectors Explained</h1>
+
+<div class="lecture-container">
+
+    <!-- Multiple Element Selector -->
+    <div class="section">
+        <div class="section-title">1. Multiple Element Selector</div>
+        <p>Selects multiple element types at once using a comma.</p>
+        <pre>h1, h2, p { color: darkblue; }</pre>
+        <div class="example-box">
+            <h1>Heading 1</h1>
+            <h2>Heading 2</h2>
+            <p class="example">This paragraph is also styled by the multiple element selector.</p>
+        </div>
+    </div>
+
+    <!-- Descendant Selector -->
+    <div class="section">
+        <div class="section-title">2. Descendant Selector</div>
+        <p>Selects all elements inside a parent element (any level).</p>
+        <pre>div p { color: green; }</pre>
+        <div class="example-box">
+            <div>
+                <p class="example">This paragraph is inside a div and turns green.</p>
+            </div>
+        </div>
+    </div>
+
+    <!-- Child Selector -->
+    <div class="section">
+        <div class="section-title">3. Child Selector</div>
+        <p>Selects only direct children of a parent element.</p>
+        <pre>div > p { font-weight: bold; }</pre>
+        <div class="example-box">
+            <div>
+                <p class="example">Direct child paragraph (bold).</p>
+                <div>
+                    <p class="example">Nested paragraph (not bold because not direct child).</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Adjacent Sibling Selector -->
+    <div class="section">
+        <div class="section-title">4. Adjacent Sibling Selector</div>
+        <p>Selects the element immediately after another element.</p>
+        <pre>h3 + p { background-color: yellow; }</pre>
+        <div class="example-box">
+            <h3>Heading 3</h3>
+            <p class="example">This paragraph is immediately after h3 (yellow background).</p>
+            <p class="example">This paragraph is not immediately after h3 (no yellow).</p>
+        </div>
+    </div>
+
+    <!-- Attribute Selector -->
+    <div class="section">
+        <div class="section-title">5. Attribute Selector</div>
+        <p>Selects elements based on their attributes.</p>
+        <pre>
+a[href] { color: blue; }
+a[target="_blank"] { font-weight: bold; }
+        </pre>
+        <div class="example-box">
+            <a href="https://example.com">Normal Link</a><br>
+            <a href="https://example.com" target="_blank">Bold Link with target="_blank"</a>
+        </div>
+    </div>
+
+    <!-- Pseudo-class Selector -->
+    <div class="section">
+        <div class="section-title">6. Pseudo-class Selector</div>
+        <p>Styles elements in a specific state.</p>
+        <pre>p:hover { color: red; }</pre>
+        <div class="example-box">
+            <p class="example">Hover over this paragraph to turn it red.</p>
+        </div>
+    </div>
+
+    <!-- Pseudo-element Selector -->
+    <div class="section">
+        <div class="section-title">7. Pseudo-element Selector</div>
+        <p>Styles a part of an element.</p>
+        <pre>p::first-letter { font-size: 24px; color: purple; }</pre>
+        <div class="example-box">
+            <p class="example">This paragraph has its first letter enlarged and colored purple.</p>
+        </div>
+    </div>
+
+</div>
+<a href="index.html">Back to Home</a>
+</body>
+</html>

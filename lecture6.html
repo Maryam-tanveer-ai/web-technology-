@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture: HTML Forms</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 20px;
+        }
+        .lecture-container {
+            max-width: 900px;
+            margin: auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background-color: #fafafa;
+        }
+        .section-title {
+            font-weight: bold;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        h3 {
+            margin-top: 0;
+            color: #007BFF;
+        }
+        pre {
+            background-color: #e8e8e8;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        li {
+            margin: 5px 0;
+        }
+        input, textarea, select, button {
+            margin: 5px 0 15px 0;
+            padding: 5px;
+            width: 100%;
+            max-width: 400px;
+        }
+        button {
+            width: auto;
+            background-color: #007BFF;
+            color: white;
+            border: none;
+            padding: 8px 15px;
+            border-radius: 4px;
+            cursor: pointer;
+        }
+        button:hover {
+            background-color: #0056b3;
+        }
+        img {
+            max-width: 100%;
+            border-radius: 6px;
+            margin-top: 10px;
+            box-shadow: 0 0 5px rgba(0,0,0,0.2);
+        }
+    </style>
+</head>
+<body>
+
+<h1>Lecture: HTML Forms</h1>
+
+<div class="lecture-container">
+
+    <!-- Introduction -->
+    <div class="section">
+        <div class="section-title">1. Introduction to HTML Forms</div>
+        <p>HTML forms are used to collect user input and send it to a server for processing. Forms can include text fields, checkboxes, radio buttons, dropdowns, file uploads, buttons, and more.</p>
+    </div>
+
+    <!-- Form Structure -->
+    <div class="section">
+        <div class="section-title">2. Form Structure</div>
+        <pre>
+&lt;form action="submit.php" method="post"&gt;
+    <!-- Form controls go here -->
+&lt;/form&gt;
+        </pre>
+        <p><strong>Attributes:</strong></p>
+        <ul>
+            <li><strong>action:</strong> URL or file where data is sent.</li>
+            <li><strong>method:</strong> GET or POST.</li>
+            <li><strong>enctype:</strong> Used for file uploads (multipart/form-data).</li>
+        </ul>
+    </div>
+
+    <!-- Common Form Elements -->
+    <div class="section">
+        <div class="section-title">3. Common Form Elements</div>
+        <ul>
+            <li>&lt;input&gt; – Single-line text, password, checkbox, radio, file.</li>
+            <li>&lt;textarea&gt; – Multi-line text input.</li>
+            <li>&lt;select&gt; – Dropdown list.</li>
+            <li>&lt;button&gt; – Submit or custom button.</li>
+            <li>&lt;label&gt; – Text label for inputs.</li>
+        </ul>
+    </div>
+
+    <!-- Example Form with Working Image -->
+    <div class="section">
+        <div class="section-title">4. Example HTML Form</div>
+        <p>Below is a sample form and an illustration of how it might appear in a browser:</p>
+        
+        <!-- Working image from Wikimedia Commons -->
+        <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/65/HTML_form_example.png/640px-HTML_form_example.png" 
+             alt="Example HTML Form">
+
+        <pre>
+&lt;form action="/submit.php" method="post"&gt;
+    &lt;label for="name"&gt;Name:&lt;/label&gt;
+    &lt;input type="text" id="name" name="name" placeholder="Enter your name"&gt;
+
+    &lt;label for="email"&gt;Email:&lt;/label&gt;
+    &lt;input type="email" id="email" name="email" placeholder="Enter your email"&gt;
+
+    &lt;label&gt;Gender:&lt;/label&gt;
+    &lt;input type="radio" name="gender" value="male"&gt; Male
+    &lt;input type="radio" name="gender" value="female"&gt; Female
+
+    &lt;label for="country"&gt;Country:&lt;/label&gt;
+    &lt;select id="country" name="country"&gt;
+        &lt;option value="pakistan"&gt;Pakistan&lt;/option&gt;
+        &lt;option value="usa"&gt;USA&lt;/option&gt;
+        &lt;option value="uk"&gt;UK&lt;/option&gt;
+    &lt;/select&gt;
+
+    &lt;label for="message"&gt;Message:&lt;/label&gt;
+    &lt;textarea id="message" name="message" rows="4" cols="40"&gt;&lt;/textarea&gt;
+
+    &lt;button type="submit"&gt;Submit&lt;/button&gt;
+&lt;/form&gt;
+        </pre>
+    </div>
+
+    <!-- HTML5 Enhancements -->
+    <div class="section">
+        <div class="section-title">5. HTML5 Form Enhancements</div>
+        <ul>
+            <li>New input types: <code>email</code>, <code>tel</code>, <code>url</code>, <code>number</code>, <code>date</code>.</li>
+            <li>Required fields: <code>required</code> attribute.</li>
+            <li>Placeholders: Hint text inside inputs.</li>
+            <li>Pattern validation: <code>pattern</code> attribute for custom validation.</li>
+        </ul>
+        <pre>
+&lt;input type="email" name="email" required placeholder="Enter your email"&gt;
+&lt;input type="tel" name="phone" pattern="[0-9]{10}" placeholder="Enter 10-digit phone number"&gt;
+        </pre>
+    </div>
+
+</div>
+<a href="index.html">Back to Home</a>
+</body>
+</html>

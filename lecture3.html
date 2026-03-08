@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture: HTML Overview</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background-color: #f5f5f5;
+        }
+        .lecture-container {
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            max-width: 800px;
+            margin: auto;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background-color: #fafafa;
+        }
+        .section-title {
+            font-weight: bold;
+            color: #333;
+            font-size: 18px;
+            margin-bottom: 10px;
+        }
+        h3 {
+            margin-top: 0;
+            color: #007BFF;
+        }
+        ul {
+            margin: 5px 0 15px 20px;
+        }
+        pre {
+            background-color: #e8e8e8;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        a {
+            display: inline-block;
+            margin-top: 20px;
+            text-decoration: none;
+            color: #007BFF;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Lecture: HTML Overview</h1>
+
+<div class="lecture-container">
+
+    <div class="section">
+        <div class="section-title">History of HTML</div>
+        <p>HTML (HyperText Markup Language) was created by Tim Berners-Lee in 1991 as the standard language for creating web pages. It has evolved through multiple versions, with HTML5 being the latest standard, offering advanced features for multimedia and modern web applications.</p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Difference between HTML & XHTML</div>
+        <ul>
+            <li><strong>HTML:</strong> Less strict, tags are not always closed, case-insensitive.</li>
+            <li><strong>XHTML:</strong> XML-based, stricter syntax rules, all tags must be closed, case-sensitive.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Elements and Tags</div>
+        <p>HTML consists of <strong>elements</strong> defined by <strong>tags</strong>. A typical element has an opening tag, content, and a closing tag:</p>
+        <pre>&lt;p&gt;This is a paragraph.&lt;/p&gt;</pre>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Example: Hello World</div>
+        <p>This is the simplest HTML page that displays "Hello World" in the browser:</p>
+        <pre>
+&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;body&gt;
+    &lt;h1&gt;Hello World&lt;/h1&gt;
+&lt;/body&gt;
+&lt;/html&gt;
+        </pre>
+        <p>When you open this file in a browser, it will show <strong>Hello World</strong> as a heading.</p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Block Level vs. Inline Elements</div>
+        <ul>
+            <li><strong>Block-level elements:</strong> Start on a new line and take up full width. Examples: &lt;div&gt;, &lt;p&gt;, &lt;h1&gt;-&lt;h6&gt;.</li>
+            <li><strong>Inline elements:</strong> Do not start on a new line and take up only as much width as necessary. Examples: &lt;span&gt;, &lt;a&gt;, &lt;strong&gt;.</li>
+        </ul>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Introduction to HTML Validator</div>
+        <p>An HTML validator is a tool that checks the markup of your web pages for errors or deviations from web standards. Popular validators include the <a href="https://validator.w3.org/" target="_blank">W3C HTML Validator</a>.</p>
+    </div>
+
+    <div class="section">
+        <div class="section-title">Conclusion</div>
+        <p>HTML is the foundation of web development. Understanding its history, syntax, elements, and standards ensures that web pages are properly structured, accessible, and compatible across browsers and devices.</p>
+    </div>
+
+</div>
+
+<a href="index.html">Back to Home</a>
+
+</body>
+</html>

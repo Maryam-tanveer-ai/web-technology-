@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture: HTML5 and Layout Design</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 20px;
+        }
+        .lecture-container {
+            max-width: 900px;
+            margin: auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background-color: #fafafa;
+        }
+        .section-title {
+            font-weight: bold;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        h3 {
+            margin-top: 0;
+            color: #007BFF;
+        }
+        pre {
+            background-color: #e8e8e8;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Lecture: HTML5, Semantic Elements, and Layout Design</h1>
+
+<div class="lecture-container">
+
+    <!-- HTML5 Introduction -->
+    <div class="section">
+        <div class="section-title">1. Introduction to HTML5</div>
+        <ul>
+            <li><strong>Responsive Design:</strong> Websites automatically adjust layout and content based on screen size.</li>
+            <li><strong>Viewport Meta Tag:</strong> Ensures websites scale correctly on different screens.</li>
+            <li><strong>Flexible Multimedia:</strong> Supports native <code>&lt;video&gt;</code> and <code>&lt;audio&gt;</code> elements without plugins.</li>
+            <li><strong>Cross-Platform Compatibility:</strong> Elements like <code>&lt;canvas&gt;</code> allow interactive graphics on multiple devices.</li>
+            <li><strong>Forms and Input Types:</strong> New input types like <code>email</code>, <code>tel</code>, <code>date</code> adjust automatically on devices.</li>
+            <li><strong>Offline Support:</strong> Technologies like <code>localStorage</code> and service workers allow offline capabilities.</li>
+        </ul>
+    </div>
+
+    <!-- Semantic vs Non-Semantic -->
+    <div class="section">
+        <div class="section-title">2. Semantic vs Non-Semantic Elements</div>
+        <p><strong>Non-Semantic Elements:</strong> &lt;div&gt; and &lt;span&gt; do not describe content meaning.</p>
+        <p><strong>Semantic Elements:</strong> Describe content purpose, improve readability, accessibility, and SEO.</p>
+        <ul>
+            <li>&lt;header&gt; – Top section of a page, usually contains logo/navigation.</li>
+            <li>&lt;footer&gt; – Bottom section, contains copyright or contact info.</li>
+            <li>&lt;article&gt; – Independent content piece like a blog post.</li>
+            <li>&lt;section&gt; – Thematic grouping of content.</li>
+            <li>&lt;nav&gt; – Navigation links.</li>
+            <li>&lt;aside&gt; – Sidebar content, related but separate.</li>
+            <li>&lt;figure&gt; and &lt;figcaption&gt; – For images and captions.</li>
+            <li>&lt;canvas&gt; – Graphics and drawings using JavaScript.</li>
+        </ul>
+    </div>
+
+    <!-- Table Example -->
+    <div class="section">
+        <div class="section-title">3. Tables in HTML</div>
+        <p>Tables display data in rows and columns:</p>
+        <pre>
+&lt;table border="1"&gt;
+    &lt;tr&gt;&lt;th>Name&lt;/th&gt;&lt;th>Age&lt;/th&gt;&lt;/tr&gt;
+    &lt;tr&gt;&lt;td>Maryam&lt;/td&gt;&lt;td>20&lt;/td&gt;&lt;/tr&gt;
+&lt;/table&gt;
+        </pre>
+    </div>
+
+    <!-- Div and Span -->
+    <div class="section">
+        <div class="section-title">4. Div and Span</div>
+        <p>&lt;div&gt; is a block container, &lt;span&gt; is inline:</p>
+        <pre>
+&lt;div style="background-color: lightblue; padding:10px;"&gt;
+  &lt;h2&gt;Header&lt;/h2&gt;
+  &lt;p&gt;This is a &lt;span style="color:red"&gt;highlighted&lt;/span&gt; word.&lt;/p&gt;
+&lt;/div&gt;
+        </pre>
+    </div>
+
+    <!-- Layout Design -->
+    <div class="section">
+        <div class="section-title">5. Layout Design</div>
+        <p>Using &lt;div&gt; and CSS Flexbox for layout:</p>
+        <pre>
+&lt;div style="background-color:#003366; color:white; padding:10px;"&gt;Header&lt;/div&gt;
+
+&lt;div style="display:flex;"&gt;
+  &lt;div style="flex:1; background-color:lightgray; padding:10px;"&gt;Sidebar&lt;/div&gt;
+  &lt;div style="flex:3; background-color:white; padding:10px;"&gt;Main Content&lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div style="background-color:#003366; color:white; padding:10px;"&gt;Footer&lt;/div&gt;
+        </pre>
+    </div>
+
+</div>
+<a href="index.html">Back to Home</a>
+</body>
+</html>

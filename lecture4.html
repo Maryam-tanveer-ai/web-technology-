@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture: HTML Tables, Div, Span, and Layout</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 20px;
+        }
+        .lecture-container {
+            max-width: 900px;
+            margin: auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background-color: #fafafa;
+        }
+        .section-title {
+            font-weight: bold;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        h3 {
+            margin-top: 0;
+            color: #007BFF;
+        }
+        pre {
+            background-color: #e8e8e8;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        li {
+            margin: 5px 0;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Lecture: HTML Tables, Div, Span, and Layout Design</h1>
+
+<div class="lecture-container">
+
+    <!-- Tables Section -->
+    <div class="section">
+        <div class="section-title">1. Tables in HTML</div>
+        <p>Tables are used to display data in rows and columns.</p>
+        <pre>
+&lt;table border="1"&gt;
+    &lt;tr&gt;
+        &lt;th&gt;Name&lt;/th&gt;
+        &lt;th&gt;Age&lt;/th&gt;
+        &lt;th&gt;City&lt;/th&gt;
+    &lt;/tr&gt;
+    &lt;tr&gt;
+        &lt;td&gt;Maryam&lt;/td&gt;
+        &lt;td&gt;20&lt;/td&gt;
+        &lt;td&gt;Karachi&lt;/td&gt;
+    &lt;/tr&gt;
+&lt;/table&gt;
+        </pre>
+        <p><strong>Explanation:</strong> &lt;table&gt; creates a table, &lt;tr&gt; is a table row, &lt;th&gt; is a header, and &lt;td&gt; is a cell.</p>
+    </div>
+
+    <!-- Div Section -->
+    <div class="section">
+        <div class="section-title">2. Div in HTML</div>
+        <p>&lt;div&gt; is a block-level container used to group content.</p>
+        <pre>
+&lt;div style="background-color: lightblue; padding: 10px;"&gt;
+    &lt;h2&gt;Welcome&lt;/h2&gt;
+    &lt;p&gt;This is a div container.&lt;/p&gt;
+&lt;/div&gt;
+        </pre>
+        <p><strong>Use:</strong> Organizing sections like headers, footers, or sidebars.</p>
+    </div>
+
+    <!-- Span Section -->
+    <div class="section">
+        <div class="section-title">3. Span in HTML</div>
+        <p>&lt;span&gt; is an inline container for styling parts of text.</p>
+        <pre>
+&lt;p&gt;This is a &lt;span style="color:red; font-weight:bold;"&gt;highlighted&lt;/span&gt; word.&lt;/p&gt;
+        </pre>
+        <p><strong>Use:</strong> Apply styles to a small part of a paragraph without affecting the whole text.</p>
+    </div>
+
+    <!-- Layout Design Section -->
+    <div class="section">
+        <div class="section-title">4. Layout Design in HTML</div>
+        <p>Using &lt;div&gt; and CSS, we can design a page layout with header, sidebar, main content, and footer.</p>
+        <pre>
+&lt;div style="background-color:#003366; color:white; padding:10px;"&gt;
+    Header
+&lt;/div&gt;
+
+&lt;div style="display:flex;"&gt;
+    &lt;div style="flex:1; background-color:lightgray; padding:10px;"&gt;
+        Sidebar
+    &lt;/div&gt;
+    &lt;div style="flex:3; background-color:white; padding:10px;"&gt;
+        Main Content
+    &lt;/div&gt;
+&lt;/div&gt;
+
+&lt;div style="background-color:#003366; color:white; padding:10px;"&gt;
+    Footer
+&lt;/div&gt;
+        </pre>
+        <p><strong>Explanation:</strong> The header and footer span full width. Flexbox is used to place sidebar and main content side by side.</p>
+    </div>
+
+</div>
+<a href="index.html">Back to Home</a>
+</body>
+</html>

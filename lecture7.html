@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lecture: CSS Introduction</title>
+    <style>
+        /* Internal CSS Example */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f5f5f5;
+            margin: 20px;
+            line-height: 1.6;
+        }
+        .lecture-container {
+            max-width: 900px;
+            margin: auto;
+            background-color: #fff;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 0 10px rgba(0,0,0,0.1);
+        }
+        .section {
+            margin-bottom: 20px;
+            padding: 15px;
+            border: 1px solid #ccc;
+            border-radius: 6px;
+            background-color: #fafafa;
+        }
+        .section-title {
+            font-weight: bold;
+            font-size: 18px;
+            color: #333;
+            margin-bottom: 10px;
+        }
+        pre {
+            background-color: #e8e8e8;
+            padding: 10px;
+            border-radius: 4px;
+            overflow-x: auto;
+        }
+        h3 {
+            color: #007BFF;
+            margin-top: 0;
+        }
+        p, li {
+            margin: 5px 0;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        .example-box {
+            padding: 10px;
+            margin: 10px 0;
+            border-radius: 4px;
+        }
+        .inline-example {
+            background-color: #d1e7dd;
+        }
+        .internal-example {
+            background-color: #ffe5b4;
+        }
+        .external-example {
+            background-color: #f8d7da;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Lecture: CSS Introduction</h1>
+
+<div class="lecture-container">
+
+    <!-- Introduction -->
+    <div class="section">
+        <div class="section-title">1. Introduction to CSS</div>
+        <p>CSS (Cascading Style Sheets) is used to control the appearance of HTML elements. It separates content (HTML) from presentation (styles) for better maintainability and flexibility.</p>
+    </div>
+
+    <!-- Syntax -->
+    <div class="section">
+        <div class="section-title">2. CSS Syntax</div>
+        <p>The basic syntax of CSS:</p>
+        <pre>
+selector {
+    property: value;
+}
+        </pre>
+        <p><strong>Example:</strong></p>
+        <pre>
+p {
+    color: blue;
+    font-size: 18px;
+}
+        </pre>
+    </div>
+
+    <!-- Properties -->
+    <div class="section">
+        <div class="section-title">3. Common CSS Properties</div>
+        <ul>
+            <li><strong>color:</strong> Text color</li>
+            <li><strong>background-color:</strong> Background color</li>
+            <li><strong>font-family:</strong> Font type</li>
+            <li><strong>font-size:</strong> Size of text</li>
+            <li><strong>margin:</strong> Space outside element</li>
+            <li><strong>padding:</strong> Space inside element</li>
+            <li><strong>border:</strong> Border around element</li>
+        </ul>
+    </div>
+
+    <!-- Ways to Use CSS -->
+    <div class="section">
+        <div class="section-title">4. Ways to Use CSS</div>
+        <ul>
+            <li><strong>Inline CSS:</strong> Directly in the element using <code>style</code> attribute.
+                <div class="example-box inline-example">
+                    &lt;p style="color:red; font-weight:bold;"&gt;This is inline CSS.&lt;/p&gt;
+                </div>
+            </li>
+            <li><strong>Internal CSS:</strong> Inside <code>&lt;style&gt;</code> tag in the HTML <code>&lt;head&gt;</code>.
+                <div class="example-box internal-example">
+                    &lt;style&gt;<br>
+                    h3 { color: green; }<br>
+                    &lt;/style&gt;
+                </div>
+            </li>
+            <li><strong>External CSS:</strong> Using a separate CSS file linked with <code>&lt;link&gt;</code>.
+                <div class="example-box external-example">
+                    &lt;link rel="stylesheet" href="styles.css"&gt;
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <!-- Font Family -->
+    <div class="section">
+        <div class="section-title">5. Font Family</div>
+        <p>CSS allows you to change the font of your text using <code>font-family</code> property:</p>
+        <pre>
+p {
+    font-family: Arial, "Times New Roman", sans-serif;
+}
+        </pre>
+        <p>Fonts are applied in order; if the first is unavailable, the next is used.</p>
+    </div>
+
+    <!-- Identifying Elements -->
+    <div class="section">
+        <div class="section-title">6. Identifying Elements</div>
+        <ul>
+            <li><strong>By Tag:</strong> p, h1, div, etc.</li>
+            <li><strong>By Class:</strong> <code>.classname</code></li>
+            <li><strong>By ID:</strong> <code>#idname</code></li>
+        </ul>
+        <pre>
+/* By tag */
+p { color: blue; }
+
+/* By class */
+.myClass { font-size: 16px; }
+
+/* By ID */
+#myId { background-color: yellow; }
+        </pre>
+    </div>
+
+    <!-- Specificity -->
+    <div class="section">
+        <div class="section-title">7. CSS Specificity</div>
+        <p>When multiple CSS rules apply, the browser decides which to use based on <strong>specificity</strong>:</p>
+        <ul>
+            <li>Inline style → Highest priority</li>
+            <li>ID selector → High priority</li>
+            <li>Class, pseudo-class, attribute selectors → Medium priority</li>
+            <li>Tag selectors → Lowest priority</li>
+        </ul>
+        <pre>
+/* Inline style has highest priority */
+&lt;p style="color:red;"&gt;Text&lt;/p&gt;
+
+/* ID selector overrides class */
+#myId { color: green; }
+
+/* Class selector */
+.myClass { color: blue; }
+
+/* Tag selector */
+p { color: black; }
+        </pre>
+    </div>
+
+</div>
+<a href="index.html">Back to Home</a>
+</body>
+</html>
